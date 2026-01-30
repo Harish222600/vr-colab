@@ -1,0 +1,42 @@
+Determining if the function wsyncup exists in the /usr/lib/x86_64-linux-gnu/libcurses.so passed with the following output:
+Change Dir: /content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake cmTC_a9f90/fast && gmake  -f CMakeFiles/cmTC_a9f90.dir/build.make CMakeFiles/cmTC_a9f90.dir/build
+gmake[1]: Entering directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a9f90.dir/CheckFunctionExists.c.o
+/usr/bin/gcc   -DCHECK_FUNCTION_EXISTS=wsyncup -o CMakeFiles/cmTC_a9f90.dir/CheckFunctionExists.c.o -c /content/cmake-3.19.6/Modules/CheckFunctionExists.c
+Linking C executable cmTC_a9f90
+/content/cmake-3.19.6/Bootstrap.cmk/cmake -E cmake_link_script CMakeFiles/cmTC_a9f90.dir/link.txt --verbose=1
+/usr/bin/gcc  -DCHECK_FUNCTION_EXISTS=wsyncup -rdynamic CMakeFiles/cmTC_a9f90.dir/CheckFunctionExists.c.o -o cmTC_a9f90  -lcurses 
+gmake[1]: Leaving directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function cbreak exists in the /usr/lib/x86_64-linux-gnu/libncurses.so passed with the following output:
+Change Dir: /content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake cmTC_9405d/fast && gmake  -f CMakeFiles/cmTC_9405d.dir/build.make CMakeFiles/cmTC_9405d.dir/build
+gmake[1]: Entering directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9405d.dir/CheckFunctionExists.c.o
+/usr/bin/gcc   -DCHECK_FUNCTION_EXISTS=cbreak -o CMakeFiles/cmTC_9405d.dir/CheckFunctionExists.c.o -c /content/cmake-3.19.6/Modules/CheckFunctionExists.c
+Linking C executable cmTC_9405d
+/content/cmake-3.19.6/Bootstrap.cmk/cmake -E cmake_link_script CMakeFiles/cmTC_9405d.dir/link.txt --verbose=1
+/usr/bin/gcc  -DCHECK_FUNCTION_EXISTS=cbreak -rdynamic CMakeFiles/cmTC_9405d.dir/CheckFunctionExists.c.o -o cmTC_9405d  -lncurses 
+gmake[1]: Leaving directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function nodelay exists in the /usr/lib/x86_64-linux-gnu/libncurses.so passed with the following output:
+Change Dir: /content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake cmTC_f3967/fast && gmake  -f CMakeFiles/cmTC_f3967.dir/build.make CMakeFiles/cmTC_f3967.dir/build
+gmake[1]: Entering directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f3967.dir/CheckFunctionExists.c.o
+/usr/bin/gcc   -DCHECK_FUNCTION_EXISTS=nodelay -o CMakeFiles/cmTC_f3967.dir/CheckFunctionExists.c.o -c /content/cmake-3.19.6/Modules/CheckFunctionExists.c
+Linking C executable cmTC_f3967
+/content/cmake-3.19.6/Bootstrap.cmk/cmake -E cmake_link_script CMakeFiles/cmTC_f3967.dir/link.txt --verbose=1
+/usr/bin/gcc  -DCHECK_FUNCTION_EXISTS=nodelay -rdynamic CMakeFiles/cmTC_f3967.dir/CheckFunctionExists.c.o -o cmTC_f3967  -lncurses 
+gmake[1]: Leaving directory '/content/cmake-3.19.6/Source/Checks/Curses-build/CMakeFiles/CMakeTmp'
+
+
+
